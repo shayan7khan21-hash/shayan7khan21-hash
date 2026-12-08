@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Shayan Khan 👋
 
-<!--
-**shayan7khan21-hash/shayan7khan21-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Software Developer | AI & Web Development Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about building useful software and learning modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying: **BS Computer Science**
+- 💻 Currently learning: **HTML, CSS, JavaScript, C#, Git & GitHub**
+- 🤖 Interested in: **Artificial Intelligence and AI-powered Applications**
+- 🌱 Goal: **Become a Professional Software Developer**
+- 🛠️ Tools: **VS Code, Visual Studio, Git & GitHub**
+- 📍 Location: **Pakistan**
+
+### 💡 My Skills
+
+- HTML
+- CSS
+- JavaScript (Learning)
+- C# (Learning)
+- Git & GitHub
+- Responsive Web Design
+
+### 🚀 My Projects
+
+- Gym Website – Responsive website using HTML and CSS.
+- Portfolio Website – Personal web development portfolio.
+- Shop Management System – Shop management application.
+
+### 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/shayan7khan21-hash)
+
+---
+
+*Always learning, always building! 💙*
